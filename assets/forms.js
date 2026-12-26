@@ -1,6 +1,6 @@
 // Guarda las solicitudes de propuesta en la base privada (Google Apps Script), que avisa por correo.
 (() => {
-  const API_URL = 'PENDIENTE_URL_PROPUESTAS';
+  const API_URL = 'https://script.google.com/macros/s/AKfycbyrNgAO9QrDBxLBsEu4hWh8u7biA3S1Bhu43Q6UZWRLH-w2efsaApee3Aa4kp3TbP2cWA/exec';
   const MAIL = 'info@continentalconsulting.org';
   const WHATSAPP = '595981123207';
   const TEXT = {
