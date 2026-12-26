@@ -8,6 +8,7 @@
     en: { sending: 'Sending…', ok: 'Thank you. We have received your request and will reply by email.', fail: 'We could not send your request. Your details are still in the form. You can send it by:', mail: 'email' },
     pt: { sending: 'Enviando…', ok: 'Obrigado. Recebemos sua solicitação e responderemos por e-mail.', fail: 'Não foi possível enviar a solicitação. Seus dados continuam no formulário. Você pode enviá-la por:', mail: 'e-mail' }
   };
+  const COURSE = { es: 'Me interesa el curso: ', en: 'I am interested in the course: ', pt: 'Tenho interesse no curso: ' };
   const lang = document.documentElement.lang.slice(0, 2);
   const t = TEXT[lang] || TEXT.es;
 
@@ -69,4 +70,13 @@
       }
     });
   });
+
+  // El botón de cada curso deja ese curso escrito en el formulario.
+  document.querySelectorAll('[data-curso]').forEach(link => link.addEventListener('click', () => {
+    const name = link.dataset.curso;
+    const select = document.getElementById('curso');
+    const message = document.getElementById('mensaje');
+    if (select && [...select.options].some(option => option.value === name)) select.value = name;
+    else if (message && (!message.value || message.value === message.dataset.auto)) message.value = message.dataset.auto = COURSE[lang in COURSE ? lang : 'es'] + name;
+  }));
 })();
