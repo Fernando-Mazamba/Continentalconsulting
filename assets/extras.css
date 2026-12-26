@@ -138,3 +138,8 @@
 .priv-note{display:block;margin-top:.8rem;font-size:.85rem;line-height:1.5;text-align:center;color:inherit}
 .priv-note a,.copyright .priv-link{color:inherit;text-decoration:underline}
 @media (max-width:768px){.transition-band .container{flex-direction:column;align-items:flex-start}.transition-band .btn-enter{align-self:stretch}.legal h1{font-size:1.8rem}}
+/* Teléfono con lista de países */
+.phone-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:.6rem}
+.phone-row select{min-width:0;text-overflow:ellipsis}
+.phone-row option{color:#222;background:#fff}
+@media (max-width:420px){.phone-row{grid-template-columns:1fr}}
