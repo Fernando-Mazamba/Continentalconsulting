@@ -4,9 +4,9 @@
   const MAIL = 'info@continentalconsulting.org';
   const WHATSAPP = '595981123207';
   const TEXT = {
-    es: { sending: 'Enviando…', ok: 'Gracias. Recibimos su solicitud y le responderemos por correo electrónico.', fail: 'No pudimos enviar la solicitud. Sus datos siguen en el formulario. Puede enviarla por:', mail: 'correo electrónico' },
-    en: { sending: 'Sending…', ok: 'Thank you. We have received your request and will reply by email.', fail: 'We could not send your request. Your details are still in the form. You can send it by:', mail: 'email' },
-    pt: { sending: 'Enviando…', ok: 'Obrigado. Recebemos sua solicitação e responderemos por e-mail.', fail: 'Não foi possível enviar a solicitação. Seus dados continuam no formulário. Você pode enviá-la por:', mail: 'e-mail' }
+    es: { sending: 'Enviando…', ok: 'Gracias. Recibimos su solicitud y le responderemos por correo electrónico o WhatsApp.', fail: 'No pudimos enviar la solicitud. Sus datos siguen en el formulario. Puede enviarla por:', mail: 'correo electrónico' },
+    en: { sending: 'Sending…', ok: 'Thank you. We have received your request and will reply by email or WhatsApp.', fail: 'We could not send your request. Your details are still in the form. You can send it by:', mail: 'email' },
+    pt: { sending: 'Enviando…', ok: 'Obrigado. Recebemos sua solicitação e responderemos por e-mail ou WhatsApp.', fail: 'Não foi possível enviar a solicitação. Seus dados continuam no formulário. Você pode enviá-la por:', mail: 'e-mail' }
   };
   const COURSE = { es: 'Me interesa el curso: ', en: 'I am interested in the course: ', pt: 'Tenho interesse no curso: ' };
   const lang = document.documentElement.lang.slice(0, 2);
