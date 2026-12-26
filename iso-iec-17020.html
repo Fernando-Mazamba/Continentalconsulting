@@ -215,7 +215,7 @@
         /* Hero Moderno - Mobile First */
         .hero {
             background: linear-gradient(rgba(26, 54, 93, 0.9), rgba(26, 54, 93, 0.8)), 
-                        url('https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+                        url('assets/img/equipo.jpg');
             background-size: cover;
             background-position: center;
             background-attachment: scroll; /* Alterado para melhor performance mobile */
@@ -1118,8 +1118,8 @@
                     <li><a href="index.html#nosotros" class="nav-link">Nosotros</a></li>
                     <li><a href="index.html#servicios" class="nav-link">Servicios</a></li>
                     <li><a href="index.html#porque-elegirnos" class="nav-link">Ventajas</a></li>
-                    <li><a href="iso-iec-17020.html" class="nav-link">ISO/IEC 17020</a></li>
-                    <li class="lang-item"><a href="iso-iec-17020.html" hreflang="es" lang="es" aria-current=true>ES</a><a href="en/iso-iec-17020.html" hreflang="en" lang="en">EN</a><a href="pt/iso-iec-17020.html" hreflang="pt" lang="pt">PT</a></li>
+                    <li><a href="index.html#normas" class="nav-link">Normas ISO</a></li>
+                    <li class="lang-item"><a href="iso-iec-17020.html" hreflang="es" lang="es" aria-current=true><img src="assets/flags/es.svg" alt="" width="24" height="18">ES</a><a href="en/iso-iec-17020.html" hreflang="en" lang="en"><img src="assets/flags/gb.svg" alt="" width="24" height="18">EN</a><a href="pt/iso-iec-17020.html" hreflang="pt" lang="pt"><img src="assets/flags/pt.svg" alt="" width="24" height="18">PT</a></li>
                     <li><a href="#contacto" class="nav-cta nav-link">Contacto</a></li>
                 </ul>
             </nav>
@@ -1129,6 +1129,7 @@
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content animate__animated animate__fadeIn">
+            <span class="norm-icon big" style="color:#0b7285"><i class="fas fa-clipboard-check"></i></span>
             <h1>Implementación de Sistema de Gestión ISO/IEC 17020</h1>
             <p>Preparamos a organismos de inspección para demostrar competencia, imparcialidad y consistencia ante el organismo de acreditación.</p>
             <div class="btn-group">
@@ -1138,6 +1139,61 @@
                 <a href="https://wa.me/595981123207?text=Hola%20Continental%20Consulting%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20implementaci%C3%B3n%20de%20ISO/IEC%2017020" class="btn btn-whatsapp" target="_blank">
                     <i class="fab fa-whatsapp"></i> Consulta Inmediata
                 </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- La norma -->
+    <section class="section" id="norma-info">
+        <div class="container">
+            <div class="section-header norm-intro"><h2>¿Qué es la norma ISO/IEC 17020?</h2><p>ISO/IEC 17020 es la norma internacional para los organismos que realizan inspecciones. Establece cómo demostrar que los inspectores son competentes, que las decisiones son imparciales y que los resultados son consistentes, sin importar quién haga el trabajo.</p></div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-users"></i></div>
+                    <div class="service-content"><h3>A quién le sirve</h3><ul><li><i class="fas fa-check-circle"></i> Organismos de inspección independientes</li><li><i class="fas fa-check-circle"></i> Áreas de inspección internas de una empresa</li><li><i class="fas fa-check-circle"></i> Empresas de inspección industrial, de equipos y de construcción</li><li><i class="fas fa-check-circle"></i> Organismos que buscan su primera acreditación</li></ul></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+                    <div class="service-content"><h3>Beneficios</h3><ul><li><i class="fas fa-check-circle"></i> Informes de inspección aceptados con más confianza</li><li><i class="fas fa-check-circle"></i> Imparcialidad demostrable ante clientes y autoridades</li><li><i class="fas fa-check-circle"></i> Inspectores con competencia evaluada y supervisada</li><li><i class="fas fa-check-circle"></i> Base para la acreditación</li></ul></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-cogs"></i></div>
+                    <div class="service-content"><h3>Qué implementamos</h3><ul><li><i class="fas fa-check-circle"></i> Imparcialidad, independencia y confidencialidad</li><li><i class="fas fa-check-circle"></i> Competencia de inspectores, equipos y métodos</li><li><i class="fas fa-check-circle"></i> Informes de inspección, quejas y apelaciones</li></ul></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Requisitos -->
+    <section class="section process-section" id="requisitos">
+        <div class="container">
+            <div class="section-header"><h2>Qué exige la norma</h2><p>Resumen de los requisitos principales, explicado en lenguaje sencillo</p></div>
+            <table class="norm-table">
+                <thead><tr><th scope="col">Requisito</th><th scope="col">Qué significa en la práctica</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">Requisitos generales</th><td>Proteger la imparcialidad, la independencia y la confidencialidad.</td></tr>
+                    <tr><th scope="row">Requisitos de estructura</th><td>Definir la entidad legal, las responsabilidades y la gestión técnica.</td></tr>
+                    <tr><th scope="row">Requisitos de recursos</th><td>Asegurar inspectores competentes, equipos adecuados y control de subcontratistas.</td></tr>
+                    <tr><th scope="row">Requisitos de proceso</th><td>Aplicar métodos, manejar muestras, conservar registros, emitir informes y tratar quejas y apelaciones.</td></tr>
+                    <tr><th scope="row">Requisitos de gestión</th><td>Controlar documentos, auditar, revisar y aplicar acciones correctivas.</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Documentos y errores -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header"><h2>Documentación y errores comunes</h2><p>Lo que conviene preparar y lo que conviene evitar</p></div>
+            <div class="services-grid two">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-folder-open"></i></div>
+                    <div class="service-content"><h3>Documentos y registros</h3><ul><li><i class="fas fa-check-circle"></i> Análisis de riesgos a la imparcialidad</li><li><i class="fas fa-check-circle"></i> Alcance y métodos de inspección</li><li><i class="fas fa-check-circle"></i> Expedientes de competencia de inspectores</li><li><i class="fas fa-check-circle"></i> Control y calibración de equipos</li><li><i class="fas fa-check-circle"></i> Modelos de informe y certificado</li><li><i class="fas fa-check-circle"></i> Quejas, apelaciones y auditoría interna</li></ul></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-exclamation-circle"></i></div>
+                    <div class="service-content"><h3>Errores comunes</h3><ul><li><i class="fas fa-times-circle"></i> No analizar los vínculos comerciales que afectan la imparcialidad</li><li><i class="fas fa-times-circle"></i> Autorizar inspectores sin supervisarlos en campo</li><li><i class="fas fa-times-circle"></i> Usar equipos sin trazabilidad</li><li><i class="fas fa-times-circle"></i> Emitir informes incompletos o ambiguos</li></ul></div>
+                </div>
             </div>
         </div>
     </section>
@@ -1254,6 +1310,18 @@
         </div>
     </section>
 
+    <!-- Preguntas frecuentes -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header"><h2>Preguntas frecuentes</h2><p>Sobre ISO/IEC 17020</p></div>
+            <div class="norm-faq">
+                <details><summary>¿Se certifica o se acredita?</summary><p>Se acredita. Un organismo de acreditación evalúa la competencia técnica y el sistema de gestión.</p></details>
+                <details><summary>¿Qué son los tipos A, B y C?</summary><p>Describen el grado de independencia del organismo respecto de lo que inspecciona. Le ayudamos a identificar cuál le corresponde.</p></details>
+                <details><summary>¿Puede acreditarse un área interna de una empresa?</summary><p>Sí, si cumple los requisitos de independencia e imparcialidad que correspondan a su tipo.</p></details>
+            </div>
+        </div>
+    </section>
+
     <!-- Sección de Normas -->
     <section class="section standards-section">
         <div class="container">
@@ -1263,58 +1331,84 @@
             </div>
             
             <div class="standards-grid">
-                <div class="standard-item" data-info="9001">
+                <a class="standard-item" href="iso-9001.html">
+                    <span class="norm-icon" style="color:#d48806"><i class="fas fa-award"></i></span>
                     <h3>9001</h3>
-                    <p>Gestión de la Calidad</p>
-                </div>
-                <div class="standard-item" data-info="14001">
+                    <p>Calidad</p>
+                    <span class="norm-go">Ver norma <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a class="standard-item" href="iso-14001.html">
+                    <span class="norm-icon" style="color:#2e8b57"><i class="fas fa-leaf"></i></span>
                     <h3>14001</h3>
-                    <p>Gestión Ambiental</p>
-                </div>
-                <div class="standard-item" data-info="45001">
+                    <p>Medio ambiente</p>
+                    <span class="norm-go">Ver norma <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a class="standard-item" href="iso-45001.html">
+                    <span class="norm-icon" style="color:#e8590c"><i class="fas fa-hard-hat"></i></span>
                     <h3>45001</h3>
-                    <p>Seguridad y Salud</p>
-                </div>
-                <div class="standard-item" data-info="22000">
+                    <p>Seguridad y salud</p>
+                    <span class="norm-go">Ver norma <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a class="standard-item" href="iso-22000.html">
+                    <span class="norm-icon" style="color:#c92a2a"><i class="fas fa-utensils"></i></span>
                     <h3>22000</h3>
-                    <p>Inocuidad Alimentaria</p>
-                </div>
-                <div class="standard-item" data-info="27001">
+                    <p>Inocuidad alimentaria</p>
+                    <span class="norm-go">Ver norma <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a class="standard-item" href="iso-iec-27001.html">
+                    <span class="norm-icon" style="color:#1c5fd4"><i class="fas fa-shield-alt"></i></span>
                     <h3>27001</h3>
-                    <p>Seguridad Informática</p>
-                </div>
-                <div class="standard-item" data-info="50001">
+                    <p>Seguridad de la información</p>
+                    <span class="norm-go">Ver norma <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a class="standard-item" href="iso-50001.html">
+                    <span class="norm-icon" style="color:#c77700"><i class="fas fa-bolt"></i></span>
                     <h3>50001</h3>
-                    <p>Gestión Energética</p>
-                </div>
-                <div class="standard-item" data-info="22301">
+                    <p>Energía</p>
+                    <span class="norm-go">Ver norma <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a class="standard-item" href="iso-22301.html">
+                    <span class="norm-icon" style="color:#0b8793"><i class="fas fa-sync-alt"></i></span>
                     <h3>22301</h3>
-                    <p>Continuidad del Negocio</p>
-                </div>
-                <div class="standard-item" data-info="37001">
+                    <p>Continuidad del negocio</p>
+                    <span class="norm-go">Ver norma <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a class="standard-item" href="iso-37001.html">
+                    <span class="norm-icon" style="color:#6741d9"><i class="fas fa-balance-scale"></i></span>
                     <h3>37001</h3>
                     <p>Antisoborno</p>
-                </div>
-                <div class="standard-item" data-info="13485">
+                    <span class="norm-go">Ver norma <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a class="standard-item" href="iso-13485.html">
+                    <span class="norm-icon" style="color:#d6336c"><i class="fas fa-heartbeat"></i></span>
                     <h3>13485</h3>
-                    <p>Dispositivos Médicos</p>
-                </div>
-                <div class="standard-item" data-info="17020">
+                    <p>Dispositivos médicos</p>
+                    <span class="norm-go">Ver norma <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a class="standard-item" href="iso-iec-17020.html">
+                    <span class="norm-icon" style="color:#0b7285"><i class="fas fa-clipboard-check"></i></span>
                     <h3>17020</h3>
-                    <p>Organismos de Inspección</p>
-                </div>
-                <div class="standard-item" data-info="17025">
+                    <p>Organismos de inspección</p>
+                    <span class="norm-go">Ver norma <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a class="standard-item" href="iso-iec-17025.html">
+                    <span class="norm-icon" style="color:#2b8a3e"><i class="fas fa-flask"></i></span>
                     <h3>17025</h3>
                     <p>Laboratorios</p>
-                </div>
-                <div class="standard-item" data-info="31000">
+                    <span class="norm-go">Ver norma <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a class="standard-item" href="iso-31000.html">
+                    <span class="norm-icon" style="color:#d9480f"><i class="fas fa-exclamation-triangle"></i></span>
                     <h3>31000</h3>
-                    <p>Gestión de Riesgos</p>
-                </div>
-                <div class="standard-item" data-info="41001">
+                    <p>Gestión de riesgos</p>
+                    <span class="norm-go">Ver norma <i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a class="standard-item" href="iso-41001.html">
+                    <span class="norm-icon" style="color:#495057"><i class="fas fa-building"></i></span>
                     <h3>41001</h3>
-                    <p>Gestión de Instalaciones</p>
-                </div>
+                    <p>Gestión de instalaciones</p>
+                    <span class="norm-go">Ver norma <i class="fas fa-arrow-right"></i></span>
+                </a>
             </div>
         </div>
     </section>
@@ -1407,7 +1501,7 @@
                             <input type="text" class="form-control" id="empresa" name="empresa" placeholder="Empresa / Organización">
                         </div>
                         <div class="form-group">
-                            <select class="form-control" id="norma" name="norma" data-default="17020">
+                            <select class="form-control" id="norma" name="norma">
                                 <option value="">Seleccione norma ISO</option>
                                 <option value="ISO 9001">ISO 9001 (Calidad)</option>
                                 <option value="ISO 14001">ISO 14001 (Ambiental)</option>
@@ -1418,6 +1512,10 @@
                                 <option value="ISO 22301">ISO 22301 (Continuidad del Negocio)</option>
                                 <option value="ISO 37001">ISO 37001 (Antisoborno)</option>
                                 <option value="ISO/IEC 17020" selected>ISO/IEC 17020 (Organismos de Inspección)</option>
+                                <option value="ISO 13485">ISO 13485 (Dispositivos médicos)</option>
+                                <option value="ISO/IEC 17025">ISO/IEC 17025 (Laboratorios)</option>
+                                <option value="ISO 31000">ISO 31000 (Gestión de riesgos)</option>
+                                <option value="ISO 41001">ISO 41001 (Gestión de instalaciones)</option>
                                 <option value="Otra">Otra norma ISO</option>
                             </select>
                         </div>
