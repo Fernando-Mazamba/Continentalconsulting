@@ -1,182 +1,870 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Continental Consulting | ISO consulting and implementation</title>
-  <meta name="description" content="Consulting, implementation and training in ISO standards: 9001, 14001, 45001, 22000, 27001 and ISO/IEC 17020 management systems. Request a proposal.">
-  <link rel="canonical" href="https://www.continentalconsulting.org/en/">
-  <link rel="alternate" hreflang="es" href="https://www.continentalconsulting.org/">
-  <link rel="alternate" hreflang="en" href="https://www.continentalconsulting.org/en/">
-  <link rel="alternate" hreflang="pt" href="https://www.continentalconsulting.org/pt/">
-  <link rel="alternate" hreflang="x-default" href="https://www.continentalconsulting.org/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Continental Consulting | ISO consulting and implementation">
-  <meta property="og:description" content="Consulting, implementation and training in ISO standards: 9001, 14001, 45001, 22000, 27001 and ISO/IEC 17020 management systems. Request a proposal.">
-  <meta property="og:url" content="https://www.continentalconsulting.org/en/">
-  <meta property="og:image" content="https://www.continentalconsulting.org/logo/logo.png">
-  <link rel="icon" type="image/png" href="../logo/logo.png">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-  <link rel="stylesheet" href="../assets/site.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Continental Consulting", "url": "https://www.continentalconsulting.org/", "logo": "https://www.continentalconsulting.org/logo/logo.png", "email": "info@continentalconsulting.org", "sameAs": ["https://www.facebook.com/profile.php?id=61583233783707", "https://www.instagram.com/continentalconsultingiso/", "https://www.linkedin.com/company/continental-consulting/", "https://www.youtube.com/channel/UCh7qrSqlH8nCSC11sXFXoDA"], "contactPoint": {"@type": "ContactPoint", "telephone": "+595981123207", "contactType": "customer service", "areaServed": "PY", "availableLanguage": ["es", "en", "pt"]}}</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Continental Consulting - ISO Consulting and Certification</title>
+    
+    
+    <!-- SCHEMA.ORG -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Continental Consulting",
+      "url": "https://www.continentalconsulting.org",
+      "logo": "https://www.continentalconsulting.org/logo/logo.png",
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=61583233783707",
+        "https://www.instagram.com/continentalconsultingiso/",
+        "https://www.linkedin.com/company/continental-consulting/",
+        "https://www.youtube.com/channel/UCh7qrSqlH8nCSC11sXFXoDA"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+595981123207",
+        "contactType": "customer service",
+        "areaServed": "PY",
+        "availableLanguage": ["es", "en", "pt"]
+      }
+    }
+    </script>
+    
+    <style>
+        :root {
+            --primary: #0056b3;
+            --primary-dark: #003d7a;
+            --primary-light: #0066cc;
+            --secondary: #ffc107;
+            --secondary-dark: #e0a800;
+            --accent: #2e8b57;
+            --dark: #1a365d;
+            --light: #f8f9fa;
+            --gray: #6c757d;
+            --light-gray: #e9ecef;
+            --whatsapp: #25D366;
+            --linkedin: #0077b5;
+            --instagram: #e4405f;
+            --facebook: #1877f2;
+            --youtube: #ff0000;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            background-color: #ffffff;
+            color: #333;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+        
+        button, a {
+            -webkit-tap-highlight-color: rgba(0,0,0,0.1);
+        }
+        
+        /* HEADER PRINCIPAL */
+        header {
+            background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 100%);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+        
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.8rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+        
+        .logo-img {
+            height: 50px;
+            width: auto;
+            transition: transform 0.3s;
+        }
+        
+        .logo-img:hover {
+            transform: scale(1.05);
+        }
+        
+        .logo-text {
+            color: white;
+        }
+        
+        .logo-text h1 {
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+        
+        .logo-text p {
+            font-size: 0.75rem;
+            opacity: 0.9;
+        }
+        
+        /* Menu Hamburguer */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 30px;
+            height: 21px;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            z-index: 10;
+        }
+        
+        .menu-toggle span {
+            width: 100%;
+            height: 3px;
+            background-color: white;
+            border-radius: 3px;
+            transition: all 0.3s ease;
+        }
+        
+        .menu-toggle.active span:nth-child(1) {
+            transform: translateY(9px) rotate(45deg);
+        }
+        
+        .menu-toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+        
+        .menu-toggle.active span:nth-child(3) {
+            transform: translateY(-9px) rotate(-45deg);
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+            align-items: center;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            padding: 0.5rem 0;
+            position: relative;
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--secondary);
+            transition: width 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        .nav-cta {
+            background-color: var(--secondary);
+            color: var(--dark) !important;
+            padding: 0.6rem 1.2rem !important;
+            border-radius: 30px;
+            font-weight: 600 !important;
+        }
+        
+        .nav-cta:hover {
+            background-color: white;
+            transform: translateY(-2px);
+        }
+        
+        .nav-cta::after {
+            display: none;
+        }
+        
+        /* BARRA SECUNDÁRIA DE SERVIÇOS */
+        .services-bar {
+            background: rgba(0, 86, 179, 0.95);
+            backdrop-filter: blur(5px);
+            position: fixed;
+            top: 70px;
+            width: 100%;
+            z-index: 999;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .services-nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0.5rem 5%;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .services-nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .services-nav a i {
+            font-size: 0.9rem;
+        }
+        
+        .services-nav a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+        
+        /* Ajuste para o hero (agora com duas barras fixas) */
+        .hero {
+            background: linear-gradient(rgba(26, 54, 93, 0.9), rgba(26, 54, 93, 0.8)), 
+                        url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 10rem 1rem 6rem;
+            text-align: center;
+            margin-top: 0;
+        }
+        
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 1.2rem;
+        }
+        
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .btn-group {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.9rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s;
+            font-size: 0.95rem;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(0, 86, 179, 0.3);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+        }
+        
+        .btn-whatsapp {
+            background: linear-gradient(135deg, var(--whatsapp) 0%, #5cf07c 100%);
+            color: white;
+        }
+        
+        .btn-whatsapp:hover {
+            transform: translateY(-3px);
+        }
+        
+        /* Secciones */
+        .section {
+            padding: 4rem 1rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .section-header h2 {
+            font-size: 2rem;
+            color: var(--dark);
+            display: inline-block;
+            position: relative;
+        }
+        
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            border-radius: 2px;
+        }
+        
+        .section-header p {
+            color: var(--gray);
+            margin-top: 1.5rem;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s;
+            text-align: center;
+            padding: 1.5rem;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-icon {
+            height: 70px;
+            width: 70px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            color: white;
+            font-size: 1.8rem;
+        }
+        
+        .service-card h3 a {
+            color: var(--dark);
+            text-decoration: none;
+        }
+        
+        .service-card p {
+            color: var(--gray);
+            margin: 1rem 0;
+            font-size: 0.9rem;
+        }
+        
+        /* About */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .stat-item {
+            text-align: center;
+            padding: 1rem;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .feature-item {
+            display: flex;
+            gap: 1rem;
+            padding: 1.5rem;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .feature-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+        
+        /* Contacto */
+        .contact-section {
+            background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 100%);
+            color: white;
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+        
+        .contact-form {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 1.8rem;
+            border-radius: 16px;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 0.9rem;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+            color: white;
+            margin-bottom: 1rem;
+        }
+        
+        .form-control::placeholder {
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        .social-media {
+            display: flex;
+            gap: 0.8rem;
+            margin-top: 1rem;
+        }
+        
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+        }
+        
+        .facebook-bg { background-color: var(--facebook); }
+        .instagram-bg { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+        .linkedin-bg { background-color: var(--linkedin); }
+        .youtube-bg { background-color: var(--youtube); }
+        
+        /* Footer */
+        footer {
+            background-color: #0d1b2a;
+            color: white;
+            padding: 3rem 1rem 2rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .footer-column h3 {
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links a {
+            color: #b0b7c3;
+            text-decoration: none;
+            font-size: 0.9rem;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        
+        .copyright {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.85rem;
+        }
+        
+        /* WhatsApp Float */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--whatsapp) 0%, #5cf07c 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+        
+        .whatsapp-float img {
+            width: 30px;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        
+        /* Responsive */
+        @media (max-width: 991px) {
+            .menu-toggle {
+                display: flex;
+            }
+            
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                max-width: 300px;
+                height: 100vh;
+                background: rgba(26, 54, 93, 0.98);
+                flex-direction: column;
+                justify-content: flex-start;
+                padding-top: 6rem;
+                padding-left: 2rem;
+                transition: right 0.4s;
+                z-index: 999;
+            }
+            
+            .nav-links.active {
+                right: 0;
+            }
+            
+            .services-bar {
+                top: 65px;
+            }
+            
+            .services-nav {
+                gap: 0.8rem;
+            }
+            
+            .services-nav a {
+                font-size: 0.7rem;
+                padding: 0.3rem 0.6rem;
+            }
+            
+            .hero {
+                padding: 11rem 1rem 5rem;
+            }
+            
+            .about-content, .contact-container, .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .logo-text h1 { font-size: 1rem; }
+            .logo-text p { font-size: 0.6rem; }
+            .hero h1 { font-size: 1.8rem; }
+            .services-nav a { font-size: 0.65rem; }
+            .services-nav { gap: 0.5rem; }
+        }
+    </style>
+    <link rel="stylesheet" href="../assets/extras.css">
+    <meta name="description" content="Consulting, implementation and training in ISO standards: 9001, 14001, 45001, 22000, 27001 and ISO/IEC 17020 management systems. Request a proposal.">
+    <link rel="canonical" href="https://www.continentalconsulting.org/en/">
+    <link rel="alternate" hreflang="es" href="https://www.continentalconsulting.org/">
+    <link rel="alternate" hreflang="en" href="https://www.continentalconsulting.org/en/">
+    <link rel="alternate" hreflang="pt" href="https://www.continentalconsulting.org/pt/">
+    <link rel="icon" type="image/png" href="../logo/logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="top">
-    <div class="wrap">
-      <a class="brand" href="../en/index.html"><span></span>Continental<br>Consulting</a>
-      <button id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
-      <nav id="nav">
-        <a href="#nosotros">About</a>
-        <a href="#servicios">Services</a>
-        <a href="../en/iso-iec-17020.html">ISO/IEC 17020</a>
-        <a href="#porque-elegirnos">Advantages</a>
-        <a href="https://validation.continentalconsulting.org/">Validation</a>
-        <a href="https://network.continentalconsulting.org/">ISO Network</a>
-        <div class="langs" role="group" aria-label="Language"><a href="../index.html" hreflang="es" lang="es" aria-label="Español">ES</a><a href="../en/index.html" hreflang="en" lang="en" aria-label="English" aria-current=true>EN</a><a href="../pt/index.html" hreflang="pt" lang="pt" aria-label="Português">PT</a></div>
-        <a class="btn" href="#contacto">Request a proposal</a>
-      </nav>
+    <!-- HEADER PRINCIPAL -->
+    <header>
+        <div class="navbar">
+            
+  <div class="logo-container"> <img src="../logo/logo.png" alt="Continental Consulting" class="logo-img" width="320" height="320"> 
+    <div class="logo-text">
+                    <h1>Continental Consulting</h1>
+                    <p>Professional ISO Consulting and Certification</p>
+                </div>
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav>
+                <div class="nav-overlay" id="navOverlay"></div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#inicio" class="nav-link">Home</a></li>
+                    <li><a href="#nosotros" class="nav-link">About</a></li>
+                    <li><a href="#servicios" class="nav-link">Services</a></li>
+                    <li><a href="#porque-elegirnos" class="nav-link">Advantages</a></li>
+                    <li><a href="https://validation.continentalconsulting.org/" class="nav-link" target="_blank">Validation</a></li>
+                    <li><a href="https://network.continentalconsulting.org/" class="nav-link" target="_blank">ISO Network</a></li>
+                    <li class="lang-item"><a href="../index.html" hreflang="es" lang="es">ES</a><a href="../en/index.html" hreflang="en" lang="en" aria-current=true>EN</a><a href="../pt/index.html" hreflang="pt" lang="pt">PT</a></li>
+                    <li><a href="#contacto" class="nav-cta nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- BARRA SECUNDÁRIA - SERVIÇOS ESPECÍFICOS -->
+    <div class="services-bar">
+        <div class="services-nav">
+            <a href="../en/iso-consulting.html"><i class="fas fa-certificate"></i> ISO Consulting</a>
+            <a href="../en/iso-implementation.html"><i class="fas fa-cogs"></i> Implementation</a>
+            <a href="../en/iso-iec-17020.html"><i class="fas fa-search"></i> ISO/IEC 17020</a>
+            <a href="../en/training.html"><i class="fas fa-graduation-cap"></i> Training</a>
+        </div>
     </div>
-  </header>
 
-  <main id="main">
-    <section class="hero dark" id="inicio">
-      <svg class="globe" viewBox="0 0 600 600" aria-hidden="true">
-        <defs>
-          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2f7f93"/><stop offset="1" stop-color="#14485d"/></linearGradient>
-          <linearGradient id="g2" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#1b8f91"/><stop offset="1" stop-color="#4fd1c7"/></linearGradient>
-          <clipPath id="c"><circle cx="300" cy="300" r="230"/></clipPath>
-        </defs>
-        <circle cx="300" cy="300" r="230" fill="url(#g1)"/>
-        <path clip-path="url(#c)" d="M60 330C150 520 420 560 560 250V600H60Z" fill="#0b2937" opacity=".55"/>
-        <g clip-path="url(#c)"><g transform="rotate(-14 300 300)" fill="none" stroke="#a9d3da" stroke-width="5" opacity=".6"><path d="M300 70V530"/><ellipse cx="300" cy="300" rx="75" ry="230"/><ellipse cx="300" cy="300" rx="150" ry="230"/><ellipse cx="300" cy="300" rx="206" ry="230"/><path d="M126 150 Q300 184 474 150"/><path d="M83 225 Q300 269 517 225"/><path d="M70 300 Q300 350 530 300"/><path d="M83 375 Q300 419 517 375"/><path d="M126 450 Q300 484 474 450"/></g></g>
-        <path d="M66 262C60 420 330 470 512 190L487 176 566 92 584 206 556 212C390 520 20 500 66 262Z" fill="url(#g2)"/>
-      </svg>
-      <div class="wrap">
-        <div class="txt">
-          <h1>Prepare your organization for ISO certification</h1>
-          <p class="lead">Consulting, implementation and training in ISO standards, from the initial assessment to the certification body’s audit.</p>
-          <div class="acts">
-            <a class="btn" href="#contacto">Request a proposal</a>
-            <a class="btn line" href="https://wa.me/595981123207?text=Hello%20Continental%20Consulting%2C%20I%20would%20like%20information%20about%20ISO%20consulting" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i>Ask on WhatsApp</a>
-          </div>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>Excellence in ISO Certification</h1>
+            <p>Continental Consulting leads ISO consulting and certification with customized solutions that transform organizations and optimize processes to international standards.</p>
+            <div class="btn-group">
+                <a href="#servicios" class="btn btn-primary"><i class="fas fa-chart-line"></i> Our Services</a>
+                <a href="https://wa.me/595981123207?text=Hello%20Continental%20Consulting%2C%20I%20would%20like%20information%20about%20ISO%20consulting" class="btn btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> Immediate Enquiry</a>
+            </div>
         </div>
-      </div>
     </section>
 
-    <section class="stats"><div class="wrap"><dl>
-      <div><dt>Satisfied clients</dt><dd>50+</dd></div>
-      <div><dt>ISO standards</dt><dd>15+</dd></div>
-      <div><dt>Certification rate</dt><dd>100%</dd></div>
-    </dl></div></section>
-
-    <section class="band" id="servicios">
-      <div class="wrap">
-        <h2>Specialized services</h2>
-        <p class="lead">Complete solutions for operational excellence and international certification.</p>
-        <ul class="serv">
-          <li><div><h3>Comprehensive ISO Consulting</h3></div><p>We implement complete management systems for the main ISO standards: 9001, 14001, 45001, 22000, 27001, 50001, 22301, 37001, 13485, 17020, 17025 and 31000.</p><a href="../en/iso-consulting.html" aria-label="View service: Comprehensive ISO Consulting">View service</a></li>
-          <li><div><h3>System Implementation</h3></div><p>Customized management systems, technical documentation and operating procedures adapted to your organization.</p><a href="../en/iso-implementation.html" aria-label="View service: System Implementation">View service</a></li>
-          <li class="new"><div><span class="tag">New service</span><h3>ISO/IEC 17020 Management System</h3></div><p>Implementation for inspection bodies seeking accreditation: impartiality, technical competence, methods and reports.</p><a href="../en/iso-iec-17020.html" aria-label="View service: ISO/IEC 17020 Management System">View service</a></li>
-          <li><div><h3>Accredited Training</h3></div><p>Certified courses for Internal Auditors and Lead Auditors in ISO standards. In-company, virtual and in-person training.</p><a href="../en/training.html" aria-label="View service: Accredited Training">View service</a></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="band mist">
-      <div class="wrap">
-        <h2>Our methodology</h2>
-        <p class="lead">A structured process, with responsibilities and deadlines defined from the start.</p>
-        <ol class="steps">
-          <li><h3>Assessment</h3><p>We analyze your current situation and identify gaps against the standard.</p></li>
-          <li><h3>Planning</h3><p>We define the schedule, resources and responsibilities.</p></li>
-          <li><h3>Implementation</h3><p>We develop the documentation, train your staff and put the processes to work.</p></li>
-          <li><h3>Certification</h3><p>We prepare you and support you during the accredited body’s audit.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>Standards we implement</h2>
-        <p class="lead">Choose a standard to request a proposal.</p>
-        <div class="norms">
-          <a href="#contacto" data-norm="ISO 9001"><b>ISO 9001</b>Quality management</a>
-          <a href="#contacto" data-norm="ISO 14001"><b>ISO 14001</b>Environmental management</a>
-          <a href="#contacto" data-norm="ISO 45001"><b>ISO 45001</b>Occupational health and safety</a>
-          <a href="#contacto" data-norm="ISO 22000"><b>ISO 22000</b>Food safety</a>
-          <a href="#contacto" data-norm="ISO 27001"><b>ISO 27001</b>Information security</a>
-          <a href="#contacto" data-norm="ISO 50001"><b>ISO 50001</b>Energy management</a>
-          <a href="#contacto" data-norm="ISO 22301"><b>ISO 22301</b>Business continuity</a>
-          <a href="#contacto" data-norm="ISO 37001"><b>ISO 37001</b>Anti-bribery</a>
-          <a href="#contacto" data-norm="ISO 13485"><b>ISO 13485</b>Medical devices</a>
-          <a href="#contacto" data-norm="ISO/IEC 17020" class="hot"><b>ISO/IEC 17020</b>Inspection bodies</a>
-          <a href="#contacto" data-norm="ISO/IEC 17025"><b>ISO/IEC 17025</b>Laboratories</a>
-          <a href="#contacto" data-norm="ISO 31000"><b>ISO 31000</b>Risk management</a>
+    <!-- NOSOTROS -->
+    <section class="section" id="nosotros">
+        <div class="container">
+            <div class="section-header">
+                <h2>Leadership in Consulting</h2>
+                <p>Experts in quality management system implementation</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Continental Consulting</h3>
+                    <p>We are a firm specialized in consulting, implementation and certification of ISO standards. Our team combines technical experience with practical knowledge to offer solutions adapted to each organization.</p>
+                    <p>We focus on understanding the specific needs of each client and developing management systems that not only meet international standards but also add real value to their operations.</p>
+                    <div class="about-stats">
+                        <div class="stat-item"><span class="stat-number">50+</span><br>Satisfied Clients</div>
+                        <div class="stat-item"><span class="stat-number">15+</span><br>ISO Standards</div>
+                        <div class="stat-item"><span class="stat-number">100%</span><br>Certification Rate</div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Continental Consulting team" style="width:100%; border-radius:12px;">
+                </div>
+            </div>
         </div>
-      </div>
     </section>
 
-    <section class="band dark" id="nosotros">
-      <div class="wrap two">
-        <h2>Leadership in consulting</h2>
-        <div class="prose"><p>We are a firm specialized in consulting, implementation and certification of ISO standards. Our team combines technical experience with practical knowledge to offer solutions adapted to each organization.</p><p>We focus on understanding the specific needs of each client and developing management systems that not only meet international standards but also add real value to their operations.</p></div>
-      </div>
-    </section>
-
-    <section class="band" id="porque-elegirnos">
-      <div class="wrap">
-        <h2>Competitive advantages</h2>
-        <div class="adv">
-          <div><h3>Certified expertise</h3><p>Consultants with international certifications.</p></div>
-          <div><h3>End-to-end support</h3><p>From the initial assessment to certification.</p></div>
-          <div><h3>Fast results</h3><p>An agile methodology that shortens timelines.</p></div>
-          <div><h3>Certification guarantee</h3><p>100% successful certification rate.</p></div>
-          <div><h3>Personalized support</h3><p>Dedicated attention and continuous follow-up.</p></div>
-          <div><h3>Focus on results</h3><p>We improve your processes and competitiveness.</p></div>
+    <!-- SERVICIOS -->
+    <section class="section" id="servicios" style="background-color: #f8fafc;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Specialized Services</h2>
+                <p>Complete solutions for operational excellence and international certification</p>
+            </div>
+            <div class="services-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+                <div class="service-card" data-info="cons" data-page="../en/iso-consulting.html">
+                    <div class="service-icon"><i class="fas fa-certificate"></i></div>
+                    <h3><a href="../en/iso-consulting.html" data-info="cons" data-page="../en/iso-consulting.html">Comprehensive ISO Consulting</a></h3>
+                    <p>We implement complete management systems for the main ISO standards: <a href="#contacto" class="norm-link" data-info="9001">9001</a>, <a href="#contacto" class="norm-link" data-info="14001">14001</a>, <a href="#contacto" class="norm-link" data-info="45001">45001</a>, <a href="#contacto" class="norm-link" data-info="22000">22000</a>, <a href="#contacto" class="norm-link" data-info="27001">27001</a>, <a href="#contacto" class="norm-link" data-info="50001">50001</a>, <a href="#contacto" class="norm-link" data-info="22301">22301</a>, <a href="#contacto" class="norm-link" data-info="37001">37001</a>, <a href="#contacto" class="norm-link" data-info="13485">13485</a>, <a href="#contacto" class="norm-link" data-info="17020">17020</a>, <a href="#contacto" class="norm-link" data-info="17025">17025</a> y <a href="#contacto" class="norm-link" data-info="31000">31000</a>.</p>
+                    <a href="#contacto" class="btn btn-primary" style="margin-top: auto;">Request Information</a>
+                </div>
+                <div class="service-card" data-info="impl" data-page="../en/iso-implementation.html">
+                    <div class="service-icon"><i class="fas fa-cogs"></i></div>
+                    <h3><a href="../en/iso-implementation.html" data-info="impl" data-page="../en/iso-implementation.html">System Implementation</a></h3>
+                    <p>Development of customized management systems, technical documentation and operating procedures adapted to your organization.</p>
+                    <a href="#contacto" class="btn btn-primary" style="margin-top: auto;">Request Information</a>
+                </div>
+                <div class="service-card" data-info="17020" data-page="../en/iso-iec-17020.html">
+                    <div class="service-icon"><i class="fas fa-search"></i></div>
+                    <h3><a href="../en/iso-iec-17020.html" data-info="17020" data-page="../en/iso-iec-17020.html">ISO/IEC 17020 Management System</a></h3>
+                    <p>Implementation for inspection bodies seeking accreditation: impartiality, technical competence, methods and reports.</p>
+                    <a href="#contacto" class="btn btn-primary" style="margin-top: auto;">Request Information</a>
+                </div>
+                <div class="service-card" data-info="train" data-page="../en/training.html">
+                    <div class="service-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3><a href="../en/training.html" data-info="train" data-page="../en/training.html">Accredited Training</a></h3>
+                    <p>Certified courses for Internal Auditors and Lead Auditors in ISO standards. In-company, virtual and in-person training.</p>
+                    <a href="#contacto" class="btn btn-primary" style="margin-top: auto;">Request Information</a>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="https://wa.me/595981123207?text=Hello%20Continental%20Consulting%2C%20I%20would%20like%20a%20quote%20for%20ISO%20services" class="btn btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> Quote by WhatsApp</a>
+            </div>
         </div>
-      </div>
     </section>
 
-    <section class="band dark" id="contacto">
-      <div class="wrap two">
-        <div>
-          <h2>Request your proposal</h2>
-          <p class="lead">Tell us which standard you need and we will reply by email.</p>
-          <dl class="contact">
-            <dt>Email</dt><dd><a href="mailto:info@continentalconsulting.org">info@continentalconsulting.org</a></dd>
-            <dt>WhatsApp and phone</dt><dd><a href="https://wa.me/595981123207" target="_blank" rel="noopener">+595 981 123207</a></dd>
-          </dl>
-          <div class="social"><a href="https://www.facebook.com/profile.php?id=61583233783707" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a><a href="https://www.instagram.com/continentalconsultingiso/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a><a href="https://www.linkedin.com/company/continental-consulting/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a><a href="https://www.youtube.com/channel/UCh7qrSqlH8nCSC11sXFXoDA" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a></div>
+    <!-- VENTAJAS -->
+    <section class="section" id="porque-elegirnos">
+        <div class="container">
+            <div class="section-header">
+                <h2>Competitive Advantages</h2>
+                <p>Why clients trust our services</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item"><div class="feature-icon"><i class="fas fa-user-tie"></i></div><div><h3>Certified Expertise</h3><p>Consultants with international certifications.</p></div></div>
+                <div class="feature-item"><div class="feature-icon"><i class="fas fa-handshake"></i></div><div><h3>End-to-End Support</h3><p>From the initial assessment to certification.</p></div></div>
+                <div class="feature-item"><div class="feature-icon"><i class="fas fa-bolt"></i></div><div><h3>Fast Results</h3><p>An agile methodology that shortens timelines.</p></div></div>
+                <div class="feature-item"><div class="feature-icon"><i class="fas fa-shield-alt"></i></div><div><h3>Certification Guarantee</h3><p>100% successful certification rate.</p></div></div>
+                <div class="feature-item"><div class="feature-icon"><i class="fas fa-headset"></i></div><div><h3>Personalized Support</h3><p>Dedicated attention and continuous follow-up.</p></div></div>
+                <div class="feature-item"><div class="feature-icon"><i class="fas fa-chart-line"></i></div><div><h3>Focus on Results</h3><p>We improve your processes and competitiveness.</p></div></div>
+            </div>
         </div>
-        <form data-proposal="Consultoría ISO">
-          <label>Full name <span class="small">(required)</span><input id="nombre" name="nombre" autocomplete="name" required></label>
-          <label>Email <span class="small">(required)</span><input id="email" name="email" type="email" autocomplete="email" required></label>
-          <label>Company or organization<input id="empresa" name="empresa" autocomplete="organization"></label>
-          <label>Country<input id="pais" name="pais" autocomplete="country-name"></label>
-          <label class="full">Standard or service<select id="norma" name="norma"><option value="">Select an option</option><option>ISO 9001</option><option>ISO 14001</option><option>ISO 45001</option><option>ISO 22000</option><option>ISO 27001</option><option>ISO 50001</option><option>ISO 22301</option><option>ISO 37001</option><option>ISO 13485</option><option>ISO/IEC 17020</option><option>ISO/IEC 17025</option><option>ISO 31000</option><option value="Capacitación">Training</option><option value="Otra">Another standard or service</option></select></label>
-          <label class="full">What do you need?<textarea id="mensaje" name="mensaje" rows="4"></textarea></label>
-          <button class="btn full" type="submit">Send request</button>
-          <p class="small full">We will use your details only to answer this request. It is sent through FormSubmit, an external form service.</p>
-        </form>
-      </div>
     </section>
-  </main>
 
-  <footer>
-    <div class="wrap">
-      <div class="cols">
-        <div><h3>Continental Consulting</h3><p>Consulting, implementation and training in ISO standards.</p></div>
-        <div><h3>Services</h3><ul><li><a href="../en/iso-consulting.html">Comprehensive ISO Consulting</a></li><li><a href="../en/iso-implementation.html">System Implementation</a></li><li><a href="../en/iso-iec-17020.html">ISO/IEC 17020 Management System</a></li><li><a href="../en/training.html">Accredited Training</a></li></ul></div>
-        <div><h3>Links</h3><ul><li><a href="../en/index.html">Home</a></li><li><a href="#nosotros">About</a></li><li><a href="https://validation.continentalconsulting.org/">Validation</a></li><li><a href="https://network.continentalconsulting.org/">ISO Network</a></li></ul></div>
-        <div><h3>Contact</h3><ul><li><a href="mailto:info@continentalconsulting.org">info@continentalconsulting.org</a></li><li><a href="https://wa.me/595981123207">+595 981 123207</a></li></ul></div>
-      </div>
-      <p class="end">&copy; <span id="year">2026</span> Continental Consulting. All rights reserved.</p>
-    </div>
-  </footer>
-  <a class="wa" href="https://wa.me/595981123207?text=Hello%20Continental%20Consulting%2C%20I%20would%20like%20information%20about%20ISO%20consulting" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
-  <script src="../assets/site.js"></script>
-  <script src="../assets/forms.js"></script>
+    <!-- CONTACTO -->
+    <section class="section contact-section" id="contacto">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact</h2>
+                <p>Connect with our team for personalized consulting</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><i class="fas fa-envelope"></i> info@continentalconsulting.org</p>
+                    <p><i class="fab fa-whatsapp"></i> +595 981 123207</p>
+                    <p><i class="fas fa-phone"></i> +595 981 123207</p>
+                    <h3 style="margin-top: 2rem;">Follow Us</h3>
+                    <div class="social-media">
+                        <a href="https://www.facebook.com/profile.php?id=61583233783707" class="social-icon facebook-bg"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/continentalconsultingiso/" class="social-icon instagram-bg"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/continental-consulting/" class="social-icon linkedin-bg"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.youtube.com/channel/UCh7qrSqlH8nCSC11sXFXoDA" class="social-icon youtube-bg"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="proposalForm" data-proposal="Consultoría ISO">
+                        <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Full name *" required>
+                        <input type="email" class="form-control" id="email" name="email" placeholder="Email *" required>
+                        <input type="text" class="form-control" id="empresa" name="empresa" placeholder="Company / Organization">
+                        <input type="text" class="form-control" id="norma" name="norma" placeholder="ISO standard of interest">
+                        <textarea class="form-control" id="mensaje" name="mensaje" rows="4" placeholder="Additional message"></textarea>
+                        <button type="submit" class="btn btn-secondary" style="width:100%; background:var(--secondary); color:var(--dark); padding:0.9rem; border:none; border-radius:50px; font-weight:600;"><i class="fas fa-paper-plane"></i> Send request</button>
+                    <p style="font-size:.85rem;margin-top:1rem;opacity:.9">We will use your details only to answer this request. It is sent through FormSubmit, an external form service.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column"><h3>Continental Consulting</h3><p>Leaders in ISO consulting and certification.</p></div>
+            <div class="footer-column"><h3>ISO Services</h3><ul class="footer-links"><li><a href="#servicios" data-info="9001">ISO 9001</a></li><li><a href="#servicios" data-info="14001">ISO 14001</a></li><li><a href="#servicios" data-info="45001">ISO 45001</a></li><li><a href="#servicios" data-info="22000">ISO 22000</a></li><li><a href="#servicios" data-info="27001">ISO 27001</a></li></ul></div>
+            <div class="footer-column"><h3>Links</h3><ul class="footer-links"><li><a href="#inicio">Home</a></li><li><a href="#nosotros">About</a></li><li><a href="#servicios">Services</a></li><li><a href="#contacto">Contact</a></li></ul></div>
+            <div class="footer-column"><h3>Contact</h3><ul class="footer-links"><li><a href="mailto:info@continentalconsulting.org">info@continentalconsulting.org</a></li><li><a href="https://wa.me/595981123207">+595 981 123207</a></li></ul></div>
+        </div>
+        <div class="copyright"><p>&copy; 2024 Continental Consulting. ISO Consulting and Certification</p></div>
+    </footer>
+
+    <a href="https://wa.me/595981123207?text=Hello%20Continental%20Consulting%2C%20I%20would%20like%20information%20about%20ISO%20consulting" class="whatsapp-float" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp"></a>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        const navOverlay = document.getElementById('navOverlay');
+        
+        function toggleMenu() {
+            menuToggle.classList.toggle('active');
+            navLinks.classList.toggle('active');
+            navOverlay.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        }
+        
+        menuToggle.addEventListener('click', toggleMenu);
+        if(navOverlay) navOverlay.addEventListener('click', toggleMenu);
+        
+        document.querySelectorAll('.nav-link, .services-nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                if(navLinks.classList.contains('active')) toggleMenu();
+            });
+        });
+        
+        
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                const target = document.querySelector(targetId);
+                if(target) {
+                    e.preventDefault();
+                    window.scrollTo({ top: target.offsetTop - 90, behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+    <script src="../assets/info.js"></script>
+    <script src="../assets/forms.js"></script>
 </body>
 </html>

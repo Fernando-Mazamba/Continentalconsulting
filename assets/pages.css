@@ -1,6 +1,0 @@
-/* Aplica la paleta del logotipo y el selector de idioma a las páginas interiores */
-:root{--primary:#1b6f86;--primary-dark:#113b4e;--primary-light:#1b8f91;--secondary:#4fd1c7;--secondary-dark:#35b5ab;--dark:#113b4e}
-.contact-section .section-header h2,.contact-section .section-header p{color:#fff}
-.lang-item{display:flex;gap:.7rem}
-.lang-item a[aria-current]{color:var(--secondary);font-weight:700}
-.form-control option{color:#12262f}
