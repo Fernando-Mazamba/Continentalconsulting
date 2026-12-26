@@ -1247,6 +1247,13 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="assets/pages.css">
+    <meta name="description" content="Cursos certificados para Auditores Internos y Líderes en normas ISO. Formación in-company, virtual y presencial.">
+    <link rel="canonical" href="https://www.continentalconsulting.org/capacitacao.html">
+    <link rel="alternate" hreflang="es" href="https://www.continentalconsulting.org/capacitacao.html">
+    <link rel="alternate" hreflang="en" href="https://www.continentalconsulting.org/en/training.html">
+    <link rel="alternate" hreflang="pt" href="https://www.continentalconsulting.org/pt/capacitacao.html">
+    <link rel="icon" type="image/png" href="logo/logo.png">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
@@ -1255,7 +1262,7 @@
     <header>
         <div class="navbar">
             <div class="logo-container">
-                <img src="loogo/lgo.png" alt="Continental Consulting" class="logo-img">
+                <img src="logo/logo.png" alt="Continental Consulting" class="logo-img">
                 <div class="logo-text">
                     <h1>Continental Consulting</h1>
                     <p>Capacitación Acreditada</p>
@@ -1273,7 +1280,9 @@
                         <li><a href="index.html#nosotros">Nosotros</a></li>
                         <li><a href="index.html#servicios">Servicios</a></li>
                         <li><a href="index.html#porque-elegirnos">Ventajas</a></li>
-                        <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+                        <li><a href="iso-iec-17020.html" >ISO/IEC 17020</a></li>
+                    <li class="lang-item"><a href="capacitacao.html" hreflang="es" lang="es" aria-current=true>ES</a><a href="en/training.html" hreflang="en" lang="en">EN</a><a href="pt/capacitacao.html" hreflang="pt" lang="pt">PT</a></li>
+                    <li><a href="#contacto" class="nav-cta">Contacto</a></li>
                     </ul>
                 </nav>
             </div>
@@ -1300,7 +1309,7 @@
                 <a href="#cursos" class="btn btn-primary">
                     <i class="fas fa-graduation-cap"></i> Ver Cursos
                 </a>
-                <a href="https://wa.me/595981123207?text=Hola%20Continental%20Consulting%2C%20quiero%20información%20sobre%20cursos%20acreditados%20ISO" class="btn btn-whatsapp" target="_blank" rel="noopener">
+                <a href="https://wa.me/595981123207?text=Hola%20Continental%20Consulting%2C%20quiero%20informaci%C3%B3n%20sobre%20cursos%20acreditados%20ISO" class="btn btn-whatsapp" target="_blank" rel="noopener">
                     <i class="fab fa-whatsapp"></i> Información de Cursos
                 </a>
             </div>
@@ -1396,7 +1405,7 @@
                     </div>
                     
                     <div style="margin-top: 1.5rem; display: flex; gap: 1rem; flex-wrap: wrap;">
-                        <a href="Implementación de Sistemas ISO.html" class="btn btn-primary">
+                        <a href="Implementaci%C3%B3n%20de%20Sistemas%20ISO.html" class="btn btn-primary">
                             <i class="fas fa-cogs"></i> Ver Consultoría
                         </a>
                         <a href="#contacto" class="btn btn-secondary">
@@ -1539,7 +1548,7 @@
             </div>
             
             <div style="text-align: center; margin-top: 2.5rem;">
-                <a href="https://wa.me/595981123207?text=Hola%20Continental%20Consulting%2C%20quiero%20información%20sobre%20todos%20los%20cursos%20acreditados%20ISO" class="btn btn-whatsapp" target="_blank" rel="noopener">
+                <a href="https://wa.me/595981123207?text=Hola%20Continental%20Consulting%2C%20quiero%20informaci%C3%B3n%20sobre%20todos%20los%20cursos%20acreditados%20ISO" class="btn btn-whatsapp" target="_blank" rel="noopener">
                     <i class="fab fa-whatsapp"></i> Catálogo Completo de Cursos
                 </a>
             </div>
@@ -1621,7 +1630,7 @@
                 <a href="#contacto" class="btn btn-secondary">
                     <i class="fas fa-file-alt"></i> Solicitar Brochure
                 </a>
-                <a href="https://wa.me/595981123207?text=Hola%20Continental%20Consulting%2C%20quiero%20una%20propuesta%20para%20capacitación%20ISO%20acreditada" class="btn btn-whatsapp" target="_blank" rel="noopener">
+                <a href="https://wa.me/595981123207?text=Hola%20Continental%20Consulting%2C%20quiero%20una%20propuesta%20para%20capacitaci%C3%B3n%20ISO%20acreditada" class="btn btn-whatsapp" target="_blank" rel="noopener">
                     <i class="fab fa-whatsapp"></i> WhatsApp Directo
                 </a>
             </div>
@@ -1689,7 +1698,7 @@
                 </div>
                 
                 <div class="contact-form">
-                    <form id="whatsappForm" aria-label="Formulario de contacto">
+                    <form id="proposalForm" data-proposal="Capacitación ISO" aria-label="Formulario de contacto">
                         <div class="form-group">
                             <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Nombre completo *" required aria-required="true">
                         </div>
@@ -1720,8 +1729,9 @@
                             <textarea class="form-control" id="mensaje" name="mensaje" rows="4" placeholder="Información adicional o preguntas específicas" aria-label="Mensaje adicional"></textarea>
                         </div>
                         <button type="submit" class="btn btn-secondary">
-                            <i class="fab fa-whatsapp"></i> Solicitar Información de Cursos
+                            <i class="fas fa-paper-plane"></i> Solicitar Información de Cursos
                         </button>
+                    <p style="font-size:.85rem;margin-top:1rem;opacity:.9">Usaremos sus datos solo para responder a esta solicitud. El envío se realiza mediante FormSubmit, un servicio externo de formularios.</p>
                     </form>
                 </div>
             </div>
@@ -1791,7 +1801,7 @@
     </footer>
 
     <!-- WhatsApp Flotante -->
-    <a href="https://wa.me/595981123207?text=Hola%20Continental%20Consulting%2C%20quiero%20información%20sobre%20cursos%20acreditados%20ISO" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <a href="https://wa.me/595981123207?text=Hola%20Continental%20Consulting%2C%20quiero%20informaci%C3%B3n%20sobre%20cursos%20acreditados%20ISO" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
         <img src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/whatsapp.svg" alt="WhatsApp">
     </a>
 
@@ -1829,43 +1839,6 @@
             });
         });
         
-        // Formulario WhatsApp
-        document.getElementById('whatsappForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            // Validación básica
-            const nombre = document.getElementById('nombre').value.trim();
-            const email = document.getElementById('email').value.trim();
-            
-            if (!nombre || !email) {
-                alert('Por favor, complete los campos requeridos (*)');
-                return;
-            }
-            
-            // Obtener valores del formulario
-            const empresa = document.getElementById('empresa').value.trim();
-            const curso = document.getElementById('curso').value;
-            const modalidad = document.getElementById('modalidad').value;
-            const mensaje = document.getElementById('mensaje').value.trim();
-            
-            // Crear mensaje para WhatsApp
-            let textoWhatsApp = `*SOLICITUD INFORMACIÓN CURSOS ISO*%0A%0A`;
-            textoWhatsApp += `*Nombre:* ${nombre}%0A`;
-            textoWhatsApp += `*Email:* ${email}%0A`;
-            
-            if (empresa) textoWhatsApp += `*Empresa:* ${empresa}%0A`;
-            if (curso) textoWhatsApp += `*Curso de interés:* ${curso}%0A`;
-            if (modalidad) textoWhatsApp += `*Modalidad preferida:* ${modalidad}%0A`;
-            if (mensaje) textoWhatsApp += `*Mensaje adicional:* ${mensaje}%0A`;
-            
-            textoWhatsApp += `%0A*Enviado desde la página de Capacitación Acreditada ISO*`;
-            
-            // Redirigir a WhatsApp
-            window.open(`https://wa.me/595981123207?text=${textoWhatsApp}`, '_blank');
-            
-            // Limpiar formulario
-            this.reset();
-        });
         
         // Scroll suave mejorado para móviles
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -1964,5 +1937,6 @@
             }
         });
     </script>
+    <script src="assets/forms.js"></script>
 </body>
 </html>
