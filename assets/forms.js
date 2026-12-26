@@ -1,6 +1,6 @@
-// Envía los formularios de propuesta por correo mediante FormSubmit (https://formsubmit.co).
-// El primer envío genera un correo de activación que debe confirmarse una sola vez.
+// Guarda las solicitudes de propuesta en la base privada (Google Apps Script), que avisa por correo.
 (() => {
+  const API_URL = 'PENDIENTE_URL_PROPUESTAS';
   const MAIL = 'info@continentalconsulting.org';
   const WHATSAPP = '595981123207';
   const TEXT = {
@@ -40,16 +40,16 @@
       button.textContent = t.sending;
       status.textContent = '';
       const abort = new AbortController();
-      const timer = setTimeout(() => abort.abort(), 20000);
+      const timer = setTimeout(() => abort.abort(), 30000);
       try {
-        const response = await fetch(`https://formsubmit.co/ajax/${MAIL}`, {
+        // Sin cabecera JSON: Apps Script no responde a la consulta previa (preflight) del navegador.
+        const response = await fetch(API_URL, {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ ...visible, _subject: subject, _replyto: data.email, _template: 'table' }),
+          body: JSON.stringify({ ...visible, servicio: form.dataset.proposal }),
           signal: abort.signal
         });
         const result = await response.json();
-        if (!response.ok || String(result.success) !== 'true') throw new Error(result.message);
+        if (!response.ok || !result.ok) throw new Error();
         form.reset();
         status.textContent = t.ok;
       } catch (error) {
